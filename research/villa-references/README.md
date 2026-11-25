@@ -98,6 +98,15 @@ Architecture + interior design, all 3D renders except one site photo. Captions a
 
 Patterns: strongest theme is the inner courtyard (privacy, climate, culture) and a plain street façade that opens inside; local stone, brick, perforated screens, palm-frond shading; they work across Kuwait, Saudi, Oman and Bahrain; wide range (villas, chalets, interiors, commercial). Posts include real people and family scenes. Their two most liked posts are courtyard villas.
 
+### Moqama, second batch (3 posts, pulled 2026-11-25)
+| Area | Post | What it shows | Posted | Link |
+|---|---|---|---|---|
+| 400 m² plot | 8 renders (@diar.moqama) | Family "breathing space" design: plain white street façade with timber screens; inside, brick arches, an arched timber door, a courtyard with a built-in bench and cushions, and a narrow pool; cactus and climbing plants | 2025-07-31 | instagram.com/p/DMyB79av3Dt |
+| not stated | Reel 15 s (@moqama.kw) | Render fly-through of the entrance: arched timber door, brick arch, water channel, bench. Caption: entrances mean threshold, privacy, hospitality; "a project to be built soon" | 2025-07-28 | instagram.com/reel/DMqQbu0Il3H |
+| not stated | Reel 35 s (@moqama.kw) | REAL SITE WALKTHROUGH: bare block-work and concrete, the same arches, built-in bench and a cut-out pool in a courtyard (looks like the built version of the design above; the posts don't say so). Caption: a simple idea with big returns; a breathing space doesn't need big areas; interior design next | 2026-11-23 | instagram.com/reel/DgF48sYoJSA |
+
+Useful because it shows one design from render to construction. Sheets: `images/moqama/batch2-*.jpg`.
+
 ![Villa courtyard 407 likes](images/moqama/villa-courtyard-407likes.jpg)
 ![Latest villa](images/moqama/villa-latest-sunken-majlis.jpg)
 ![400 m2 day/night](images/moqama/400m2-day-night-facade.jpg)
