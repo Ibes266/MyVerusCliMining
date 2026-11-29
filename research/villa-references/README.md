@@ -120,6 +120,17 @@ Useful because it shows one design from render to construction. Sheets: `images/
 ![Salon](images/moqama/salon-interior.jpg)
 ![Office](images/moqama/90m2-office-kuwait.jpg)
 
+## Studio 5: SHI. Design Studio (@shi.architecture, Egypt) — pulled 2026-11-29
+Architecture, interior, urban, landscape, structure and MEP drawings, master planning, supervision. Sheikh Zayed City, Giza. Their 181-page flipbook portfolio (heyzine.com/flip-book/69758a52de.html) has Residential (pages 7-123, 18 projects), Hospitality (124-141) and Mixed Use (142-181); it is not stored in this repo (104 MB).
+
+| Area | Post | What it shows | Posted | Likes | Link |
+|---|---|---|---|---|---|
+| not stated | "Al Khobar Villa" (16 pictures) | Greek-inspired family coastal resort on the Dana Bay shore ("Halfmoon Resort" on the cover). White arched buildings, rooftop pergolas, palms; pairs real construction photos (grey block shells on sand) with the finished renders | 2026-03-10 | 100 | instagram.com/p/DVtAdUXDPwk |
+| not stated | "Another design" (20 pictures) | Contemporary villa: pure horizontal masses, white façades with wood and natural stone, wide glazing, open terraces to garden and pool, stepping-stone paths, pergola courtyard, fire-pit lawn. Renders | 2026-03-14 | 289 | instagram.com/p/DV3TQh9DCI4 |
+
+![SHI coastal resort](images/shi/al-khobar-villa-halfmoon-resort.jpg)
+![SHI contemporary villa](images/shi/contemporary-villa-white-wood-stone.jpg)
+
 ## How pulling works here
 - Instagram profile pages cannot be listed without a login; the user sends individual post links instead.
 - `yt-dlp --ignore-no-formats-error -J <url>` gives caption, stats and media links (photo posts too); videos via `yt-dlp -o ID.%(ext)s <url>`. For photos, the last listed thumbnail is the full uncropped image. Logged-out requests fail at random; retry with ~10–30 s gaps.
