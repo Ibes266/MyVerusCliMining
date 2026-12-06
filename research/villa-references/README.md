@@ -131,6 +131,13 @@ Architecture, interior, urban, landscape, structure and MEP drawings, master pla
 ![SHI coastal resort](images/shi/al-khobar-villa-halfmoon-resort.jpg)
 ![SHI contemporary villa](images/shi/contemporary-villa-white-wood-stone.jpg)
 
+## Studio 6: Studio Toggle (@studiotoggle, Kuwait) — pulled 2026-12-06
+| Area | Project | What it shows | Posted | Link |
+|---|---|---|---|---|
+| 400 m² plot | "A house of courtyards", private villa, Funaitees, Kuwait, built 2025 (photos by @gijo.photo, 9 pictures) | REAL PHOTOS. Sequence of large and small courtyards that bring light to every corner without losing privacy and make the house feel larger than its plot. Large brick-paved courtyard = heart of the house with outdoor dining; "micro courtyards" give a seamless inside-outside link. Red brick everywhere, tall perforated (open-bond) brick screen wall, cacti and gravel planting, black-framed full-height glazing, olive-green outdoor furniture | 2026-12-05 | instagram.com/p/Dgk4r5CkbhF |
+
+![House of courtyards](images/toggle/house-of-courtyards.jpg)
+
 ## How pulling works here
 - Instagram profile pages cannot be listed without a login; the user sends individual post links instead.
 - `yt-dlp --ignore-no-formats-error -J <url>` gives caption, stats and media links (photo posts too); videos via `yt-dlp -o ID.%(ext)s <url>`. For photos, the last listed thumbnail is the full uncropped image. Logged-out requests fail at random; retry with ~10–30 s gaps.
