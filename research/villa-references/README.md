@@ -152,6 +152,14 @@ Architecture, interior, urban, landscape, structure and MEP drawings, master pla
 ![House in Qurtuba](images/toggle/house-in-qurtuba.jpg)
 ![House in Dahiya](images/toggle/house-in-dahiya.jpg)
 
+**Studio Toggle, house in Al Nuzha, Kuwait (under construction) — 2 reels, pulled 2026-12-12**
+- Reel "Site visit" (instagram.com/reel/DVHak9HjPRx, 2026-02-23, 256 likes, 33 s): walk through the nearly finished shell with the team measuring; on-screen text: "The house is experienced through terraces shaded by breeze blocks, skylights and hidden courtyards." Travertine-clad walls, skylight over a bathroom, narrow courtyard with breeze-block screen.
+- Reel "Custom breeze blocks" (instagram.com/reel/DP_TxncDC4D, 2025-10-19, 695 likes, 26 s): workers installing white GRC (glass-fibre reinforced concrete) breeze blocks on scaffolding; "the breeze blocks balance the rigid mass of the house with controlled degrees of porosity and privacy"; ends on renders of the travertine house with a planted terrace and a crane lifting stone panels. Main contractor @eksaat_co, GRC by @igc.kwt.
+- Useful for: how a screen of breeze blocks is built, and what contractors and materials were used.
+
+![Al Nuzha reels](images/toggle/al-nuzha-reels.jpg)
+
+
 
 
 ## How pulling works here
