@@ -138,6 +138,11 @@ Architecture, interior, urban, landscape, structure and MEP drawings, master pla
 
 ![House of courtyards](images/toggle/house-of-courtyards.jpg)
 
+**Same house, second post (2026-12-03, 143 likes, 5 pictures: 4 photos + caption slide)** — instagram.com/p/DgfvEEPkRbv. "A first glimpse" of the brick-clad home completed in 2025, designed for a couple, their two children and their book and art collection. Close-ups of the brickwork: running-bond red brick walls, open-bond perforated brick panels (bricks set with gaps for light and air) wrapping corners and around windows, thin dark metal frames and a glass balustrade; very high-resolution photos (up to 3300 x 4096). The studio says interiors will follow in later posts, so more can be captured.
+
+![Brickwork details](images/toggle/brickwork-details.jpg)
+
+
 ## How pulling works here
 - Instagram profile pages cannot be listed without a login; the user sends individual post links instead.
 - `yt-dlp --ignore-no-formats-error -J <url>` gives caption, stats and media links (photo posts too); videos via `yt-dlp -o ID.%(ext)s <url>`. For photos, the last listed thumbnail is the full uncropped image. Logged-out requests fail at random; retry with ~10–30 s gaps.
