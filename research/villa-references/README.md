@@ -142,6 +142,17 @@ Architecture, interior, urban, landscape, structure and MEP drawings, master pla
 
 ![Brickwork details](images/toggle/brickwork-details.jpg)
 
+**More Studio Toggle houses (pulled 2026-12-09)**
+
+| Area | Project | What it shows | Posted | Likes | Link |
+|---|---|---|---|---|---|
+| not stated | House in Qurtuba, private villa, Qurtuba, Kuwait (2013), 9 pictures. Team: Hend Almatrouk, Gijo Paul George | Mostly RENDERS (visualisation by the studio) plus a GROUND-FLOOR PLAN and a physical model. Austere blank white wall to the street; behind it rooms step up the gentle slope to a garden; arched verandahs with built-in seats double as outdoor rooms; open-plan living/dining overlooks the private pool and timber deck; timber louvre shutters, olive trees | 2026-11-08 | 502 | instagram.com/p/DffV_stEeSE |
+| 750 m² site | House in Dahiya, Dahiyat Abdullah Al Salem, Kuwait, 7 pictures | REAL PHOTOS (@alexanderbogorodskiy, @gijo.photo). Exposed concrete villa built around a central pool between two facing vaulted arched corridors (one indoor with museum-style wooden benches, one outdoor with concrete benches); the pool cools the air (evaporative cooling) with the colonnade; olive tree, green outdoor furniture. Studio did architecture, interior, bespoke rugs, furniture procurement and construction supervision; contractor AGM Kuwait | 2026-05-16 | 333 | instagram.com/p/DYaBLnoDLWB |
+
+![House in Qurtuba](images/toggle/house-in-qurtuba.jpg)
+![House in Dahiya](images/toggle/house-in-dahiya.jpg)
+
+
 
 ## How pulling works here
 - Instagram profile pages cannot be listed without a login; the user sends individual post links instead.
