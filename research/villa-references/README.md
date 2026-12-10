@@ -152,6 +152,11 @@ Architecture, interior, urban, landscape, structure and MEP drawings, master pla
 ![House in Qurtuba](images/toggle/house-in-qurtuba.jpg)
 ![House in Dahiya](images/toggle/house-in-dahiya.jpg)
 
+**House in Dahiya, full project page (studiotoggle.com, pulled 2026-12-10)** — 30 pictures incl. REAL DRAWINGS: ground-floor plan and a climate section. Facts from the studio: built 2026; site 750 m², built-up 1,950 m² (about 2.6x the site: several floors plus basement); from the street a stepped mass of exposed concrete with closed façades; inside, rooms open onto a central courtyard with a swimming pool lined on two sides by corridors of arches. Awards 2026: CID Highly Commended (Best New Residential Interior Design), FRAME shortlisted (House), identity Design Awards shortlisted. Interiors: black spiral stair, walnut/oak joinery, terrazzo floors, bold coloured furniture and rugs, women's dewaniya, basement lounge. Team of 12 (led by Hend Almatrouk, Gijo Paul George). Full text in `research/studio-toggle-house-in-dahiya.md`.
+
+![House in Dahiya, studio page](images/toggle/house-in-dahiya-studio-site.jpg)
+
+
 **Studio Toggle, house in Al Nuzha, Kuwait (under construction) — 2 reels, pulled 2026-12-12**
 - Reel "Site visit" (instagram.com/reel/DVHak9HjPRx, 2026-02-23, 256 likes, 33 s): walk through the nearly finished shell with the team measuring; on-screen text: "The house is experienced through terraces shaded by breeze blocks, skylights and hidden courtyards." Travertine-clad walls, skylight over a bathroom, narrow courtyard with breeze-block screen.
 - Reel "Custom breeze blocks" (instagram.com/reel/DP_TxncDC4D, 2025-10-19, 695 likes, 26 s): workers installing white GRC (glass-fibre reinforced concrete) breeze blocks on scaffolding; "the breeze blocks balance the rigid mass of the house with controlled degrees of porosity and privacy"; ends on renders of the travertine house with a planted terrace and a crane lifting stone panels. Main contractor @eksaat_co, GRC by @igc.kwt.
